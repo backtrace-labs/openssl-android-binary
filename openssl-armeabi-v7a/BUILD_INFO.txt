@@ -1,0 +1,9 @@
+OpenSSL:     3.5.10
+Source:      openssl-3.5.10.tar.gz
+SHA-256:     809c73022dfbda5dc7c6c6908cb838d59cbbace61c02f4e6b5cbf0b3c456ca03
+Target:      android-arm
+Android API: 21
+NDK:         27.3.13750724
+Compiler:    Android (13691557, +pgo, -bolt, +lto, -mlgo, based on r522817d) clang version 18.0.4 (https://android.googlesource.com/toolchain/llvm-project d8003a456d14a3deb8054cdaa529ffbf02d9b262)
+Options:     no-shared no-module no-dso no-engine no-legacy no-apps no-tests no-docs no-autoload-config no-filenames no-ui-console no-async no-thread-pool no-default-thread-pool no-comp no-ssl-trace no-ssl3 no-tls1 no-tls1_1 no-dtls no-quic no-srp no-psk no-srtp no-nextprotoneg no-ct no-ocsp no-http no-cmp no-cms no-ts no-tls-deprecated-ec no-integrity-only-ciphers no-dsa no-ec2m no-gost no-des no-rc2 no-rc4 no-idea no-bf no-cast no-camellia no-seed no-aria no-md4 no-mdc2 no-rmd160 no-whirlpool no-sm2 no-sm3 no-sm4 no-siv no-ocb no-scrypt no-argon2
+CFLAGS:      -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector-strong -D_FORTIFY_SOURCE=2
